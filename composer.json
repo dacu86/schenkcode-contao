@@ -16,7 +16,9 @@
     "license": "LGPL-3.0-or-later",
     "support": {
         "email": "info@schenkcode.de",
-        "docs": "https://schenkcode.de/fuer-betriebe"
+        "docs": "https://github.com/dacu86/schenkcode-contao#readme",
+        "source": "https://github.com/dacu86/schenkcode-contao",
+        "issues": "https://github.com/dacu86/schenkcode-contao/issues"
     },
     "authors": [
         {
