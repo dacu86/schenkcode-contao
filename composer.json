@@ -2,17 +2,42 @@
     "name": "schenkcode/contao-gutscheine",
     "description": "Gutschein-Shop von Schenkcode in Contao einbinden: kompletter Shop oder Knopf „Gutschein kaufen“ als Inhaltselement.",
     "type": "contao-bundle",
-    "keywords": ["contao", "gutschein", "gutscheine", "voucher", "gift card", "geschenkgutschein", "shop"],
+    "version": "1.0.0",
+    "keywords": [
+        "contao",
+        "gutschein",
+        "gutscheine",
+        "voucher",
+        "gift card",
+        "geschenkgutschein",
+        "shop"
+    ],
     "homepage": "https://schenkcode.de",
     "license": "LGPL-3.0-or-later",
-    "support": { "source": "https://github.com/dacu86/schenkcode-contao", "issues": "https://github.com/dacu86/schenkcode-contao/issues" },
-    "authors": [{ "name": "VersaMedia UG (haftungsbeschränkt)", "homepage": "https://schenkcode.de" }],
+    "support": {
+        "email": "info@schenkcode.de",
+        "docs": "https://schenkcode.de/fuer-betriebe"
+    },
+    "authors": [
+        {
+            "name": "VersaMedia UG (haftungsbeschränkt)",
+            "homepage": "https://schenkcode.de"
+        }
+    ],
     "require": {
         "php": "^8.3",
         "contao/core-bundle": "^5.7 || ^6.0",
         "symfony/http-client-contracts": "^3.0"
     },
-    "conflict": { "contao/manager-plugin": "<2.0 || >=3.0" },
-    "autoload": { "psr-4": { "Schenkcode\\GutscheineBundle\\": "src/" } },
-    "extra": { "contao-manager-plugin": "Schenkcode\\GutscheineBundle\\ContaoManager\\Plugin" }
+    "conflict": {
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Schenkcode\\GutscheineBundle\\": "src/"
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "Schenkcode\\GutscheineBundle\\ContaoManager\\Plugin"
+    }
 }
