@@ -1,0 +1,14 @@
+parameters:
+    schenkcode.url_default: 'https://schenkcode.de'
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        bind:
+            # Address of the platform; can be overridden with the environment variable SCHENKCODE_URL (for tests).
+            string $schenkcodeUrl: '%env(default:schenkcode.url_default:SCHENKCODE_URL)%'
+
+    Schenkcode\GutscheineBundle\:
+        resource: '../src/'
+        exclude: ['../src/ContaoManager/', '../src/SchenkcodeGutscheineBundle.php', '../src/Shop.php']

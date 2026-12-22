@@ -1,0 +1,21 @@
+{% extends '@Contao/content_element/_base.html.twig' %}
+
+{# Placeholder that https://schenkcode.de/einbau.js turns into the voucher shop or the button. #}
+{% block content %}
+    {% if backend %}
+        <p><strong>Schenkcode:</strong> {{ button ? 'SCHENKCODE.backendButton'|trans([text], 'contao_default') : 'SCHENKCODE.backendShop'|trans([shop], 'contao_default') }}</p>
+    {% elseif shop %}
+        {% add 'schenkcode_js' to body %}
+            <script src="{{ script_url }}" defer></script>
+        {% endadd %}
+        {% if button %}
+            <div data-schenkcode="{{ shop }}" data-art="knopf" data-text="{{ text }}" data-farbe="{{ color }}" data-schrift="{{ text_color }}">
+                <noscript><a href="{{ shop_url }}" target="_blank" rel="noopener">{{ text }}</a></noscript>
+            </div>
+        {% else %}
+            <div data-schenkcode="{{ shop }}">
+                <noscript><a href="{{ shop_url }}" target="_blank" rel="noopener">{{ text }}</a></noscript>
+            </div>
+        {% endif %}
+    {% endif %}
+{% endblock %}
